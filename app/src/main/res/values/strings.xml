@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Belajar Notification</string>
+
+    <string name="send_notif">Send Notif</string>
+    <string name="notif_title">WARNING!!!</string>
+    <string name="notif_message">Kak Ahmad Dateng Nih</string>
+    <string name="notif_subtext">Reminder</string>
+</resources>
